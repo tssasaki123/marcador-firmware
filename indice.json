@@ -1,0 +1,38 @@
+{
+ "formato": 1,
+ "ultima": "1.40.0",
+ "versoes": [
+  {
+   "v": "1.40.0",
+   "data": "2026-12-10",
+   "notas": "Tempo da bateria pelo consumo",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.40.0/app-marcador_sorcery.bin",
+     "tamanho": 2322032,
+     "sha256": "ffdc006d8ebde734815838d58a0d59487f6f322b86c0a2154c5860ee9ec10401"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.40.0/app-marcador_knob.bin",
+     "tamanho": 2335952,
+     "sha256": "036412a8fcf193a51889c09c0f87a3be1557000acb25fd67d31f8f9aa5478ebf"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.40.0/app-marcador_knob_f118.bin",
+     "tamanho": 2553488,
+     "sha256": "5eec14a0f2e3b5c0b23c137ce807567310377af8384e74f1d395ca5dcc6c4382"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.40.0/app-marcador_box128.bin",
+     "tamanho": 2428032,
+     "sha256": "c6b1f562b17af0284418c108333a15bf43400b39e49cd7ba3d6a09e7cb9e594f"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  }
+ ]
+}
