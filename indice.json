@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.40.0",
+ "ultima": "1.41.0",
  "versoes": [
+  {
+   "v": "1.41.0",
+   "data": "2026-12-10",
+   "notas": "Atualizar pela internet",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.41.0/app-marcador_sorcery.bin",
+     "tamanho": 2517568,
+     "sha256": "01e7191df34ca120044573ebe0c45ede5c165e64a4536b2277bf4567863fd2e8"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.41.0/app-marcador_knob.bin",
+     "tamanho": 2531504,
+     "sha256": "462ab440eb957cf762df24b817e5df35d1935263a71412cf354a6f8d8d6bb91d"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.41.0/app-marcador_knob_f118.bin",
+     "tamanho": 2760736,
+     "sha256": "954c666484fc50ba8c5f4df0ad9acdefb68bb9f12eb4fbd496dd4703e19979bc"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.41.0/app-marcador_box128.bin",
+     "tamanho": 2624096,
+     "sha256": "42b586c059e7bc78ae552475b1b3f4657a59857bd16bbeadb92062150676e78c"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.40.0",
    "data": "2026-12-10",
