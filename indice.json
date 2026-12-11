@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.41.1",
+ "ultima": "1.41.2",
  "versoes": [
+  {
+   "v": "1.41.2",
+   "data": "2026-12-11",
+   "notas": "Waveshare: Pela internet não dá mais \"Sem memória\" depois de escolher o Wi-Fi",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.41.2/app-marcador_sorcery.bin",
+     "tamanho": 2518304,
+     "sha256": "0dd9b840847a088aceeb823335f9661154a80486179e6328ebbe31ca3a292ebf"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.41.2/app-marcador_knob.bin",
+     "tamanho": 2532176,
+     "sha256": "06f16b0e3277e99aff3383bba7598a6990a7133ccc2d6b6b207ad7a4943436cf"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.41.2/app-marcador_knob_f118.bin",
+     "tamanho": 2761408,
+     "sha256": "3b4f188fb1872223932bdf39017ee2aeb6c7796371838f13aae5bc65cf7d50bb"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.41.2/app-marcador_box128.bin",
+     "tamanho": 2624912,
+     "sha256": "1962124c8368500797fbd60fab666533832a253aae19be5574ff04864371ec64"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.41.1",
    "data": "2026-12-11",
