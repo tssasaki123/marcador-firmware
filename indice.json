@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.41.0",
+ "ultima": "1.41.1",
  "versoes": [
+  {
+   "v": "1.41.1",
+   "data": "2026-12-11",
+   "notas": "Correção: Pela internet no Waveshare",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.41.1/app-marcador_sorcery.bin",
+     "tamanho": 2518032,
+     "sha256": "0f367b3264c78642b24455f252cfd0747b8e54a4e874a2080075ee68a618945c"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.41.1/app-marcador_knob.bin",
+     "tamanho": 2531888,
+     "sha256": "16b9a1546e0c90a15c440d25abe2e06faf96d14a784ee022f4f2597cfbc0175a"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.41.1/app-marcador_knob_f118.bin",
+     "tamanho": 2761216,
+     "sha256": "01aa6e61a2c679918c94d02a4f105b4d265e0492a954e6558b5eb457d7df1c52"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.41.1/app-marcador_box128.bin",
+     "tamanho": 2624624,
+     "sha256": "63633a36a142690313c7fc29211c3f27377569ff32b7ca0df11dd292d51f9562"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.41.0",
    "data": "2026-12-10",
