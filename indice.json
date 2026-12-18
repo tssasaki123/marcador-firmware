@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.43.0",
+ "ultima": "1.44.0",
  "versoes": [
+  {
+   "v": "1.44.0",
+   "data": "2026-12-18",
+   "notas": "Vida por lado (toque à esquerda −1, à direita +1; deslize do centro para os lados ±5); aro dos knobs: 4 cliques nas tela",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.44.0/app-marcador_sorcery.bin",
+     "tamanho": 2529360,
+     "sha256": "c9aa91779326d19334d1910fa49af70bc9dffa9d46bc42506117a1827edb524f"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.44.0/app-marcador_knob.bin",
+     "tamanho": 2543568,
+     "sha256": "bfcb8fccdfaf5da869bbc04a22a0e154a57abec18b48c5dadc27a775207c18e9"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.44.0/app-marcador_knob_f118.bin",
+     "tamanho": 2774880,
+     "sha256": "9b42e3dd1dc2e9c06b64a7a751b2e798a2bf2f62ced2f2689ff5a67fae85bf61"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.44.0/app-marcador_box128.bin",
+     "tamanho": 2636736,
+     "sha256": "7190f3303c5953f64c07544fbd0ce61a159781134a36a8c1d8f958904a2b97d8"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.43.0",
    "data": "2026-12-18",
