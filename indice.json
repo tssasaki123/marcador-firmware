@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.41.2",
+ "ultima": "1.42.0",
  "versoes": [
+  {
+   "v": "1.42.0",
+   "data": "2026-12-17",
+   "notas": "Modo economia de bateria (Configurações › Economia de bateria)",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.42.0/app-marcador_sorcery.bin",
+     "tamanho": 2526800,
+     "sha256": "f7aaea951ee983e798eb9dcb1e06412304c5cc83b4abd3088fd9e918059b6447"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.42.0/app-marcador_knob.bin",
+     "tamanho": 2540928,
+     "sha256": "540dcf57378339a4bbd1b409cd51000795fd4f7f3ba8bc69d0131aaad96f1a25"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.42.0/app-marcador_knob_f118.bin",
+     "tamanho": 2771920,
+     "sha256": "2d2161dc554c06e8cb01a9598f33d07cd8bd76625d864c654a16d5f35b03ea65"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.42.0/app-marcador_box128.bin",
+     "tamanho": 2634064,
+     "sha256": "f53118e17b0aee5f689eb93a4afe119cbdbc8a4e69fe411ba907f1a268b097ec"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.41.2",
    "data": "2026-12-11",
