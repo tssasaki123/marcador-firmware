@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.42.0",
+ "ultima": "1.43.0",
  "versoes": [
+  {
+   "v": "1.43.0",
+   "data": "2026-12-18",
+   "notas": "Tela Economia de bateria com o modo Equilibrada",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.43.0/app-marcador_sorcery.bin",
+     "tamanho": 2528816,
+     "sha256": "9b65481ef507c41b20997b472b36e66c65fdc985fc1873403a8442ab7551f419"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.43.0/app-marcador_knob.bin",
+     "tamanho": 2542928,
+     "sha256": "475d9f0a9f525dc55be7eb3581cb9cbd3d8f41774b73bf55649f9a09df6c6787"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.43.0/app-marcador_knob_f118.bin",
+     "tamanho": 2774192,
+     "sha256": "7dc5dcba968da6070085479b630def6fe108b0beaf3ef9da413c1f246cb62144"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.43.0/app-marcador_box128.bin",
+     "tamanho": 2636112,
+     "sha256": "41a3b4ed725bdda0ac86dfc5a03cf4440f0cc2ab35f982a8a7b8be2f4287be5c"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.42.0",
    "data": "2026-12-17",
