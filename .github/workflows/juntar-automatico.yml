@@ -1,9 +1,11 @@
 # Junta sozinho os PRs de versão nova feitos pelo Claude (branches claude/...).
 # Só junta se o PR mexer apenas em pastas de versão (vX.Y.Z/), jogos/, indice.json
 # ou README.md. PR que mexa em .github/ ou em outro lugar espera o Thiago.
+# Usa pull_request (e não pull_request_target, que o GitHub bloqueia em repositórios públicos desde 02/12/2026).
+# Os PRs vêm de branches deste mesmo repositório, então o token tem a permissão de escrita pedida abaixo.
 name: Juntar automatico
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 permissions:
   contents: write
