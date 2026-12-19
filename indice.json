@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.44.0",
+ "ultima": "1.45.0",
  "versoes": [
+  {
+   "v": "1.45.0",
+   "data": "2026-12-19",
+   "notas": "Aro dos knobs: 3 cliques nas telas com 2 a 4 opções; com o destaque na tela, tocar escolhe só a opção destacada",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.45.0/app-marcador_sorcery.bin",
+     "tamanho": 2529216,
+     "sha256": "46e447fb56ff93fdcded5b04de3cfde4c596a05730d30f2c843fd5e75af1d5ce"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.45.0/app-marcador_knob.bin",
+     "tamanho": 2543344,
+     "sha256": "e42b8d771135307ae4c02a8e4a9d8dbe319082fcc16620ed24eacf514e239417"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.45.0/app-marcador_knob_f118.bin",
+     "tamanho": 2774576,
+     "sha256": "831b4df3139de51c28370b3f39ec2e0b3b1c540362ad8e60c7f0a31439c920ec"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.45.0/app-marcador_box128.bin",
+     "tamanho": 2636528,
+     "sha256": "61e768c7233ef27cf2baf6bf7f1fcd190e3e22e022600f7986eba831857694d8"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.44.0",
    "data": "2026-12-18",
