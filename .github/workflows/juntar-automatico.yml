@@ -1,0 +1,30 @@
+# Junta sozinho os PRs de versão nova feitos pelo Claude (branches claude/...).
+# Só junta se o PR mexer apenas em pastas de versão (vX.Y.Z/), jogos/, indice.json
+# ou README.md. PR que mexa em .github/ ou em outro lugar espera o Thiago.
+name: Juntar automatico
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  juntar:
+    if: startsWith(github.head_ref, 'claude/') && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir arquivos e juntar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -e
+          gh api "repos/$REPO/pulls/$PR/files?per_page=100" --jq '.[].filename' > arquivos.txt
+          cat arquivos.txt
+          if grep -vE '^(v[0-9]+\.[0-9]+\.[0-9]+/|jogos/|indice\.json$|README\.md$)' arquivos.txt; then
+            echo "Arquivo fora das pastas de versao: fica para o Thiago juntar."
+            exit 0
+          fi
+          gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge -f sha="$SHA"
