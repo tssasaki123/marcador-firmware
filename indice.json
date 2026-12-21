@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.45.0",
+ "ultima": "1.49.0",
  "versoes": [
+  {
+   "v": "1.49.0",
+   "data": "2026-12-21",
+   "notas": "Boardgame: gestos, eliminar, Jogadas, até 8 marcadores, pausa, 11 dados, mesa com a tela do um aparelho só; Uso solo com",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.49.0/app-marcador_sorcery.bin",
+     "tamanho": 2554240,
+     "sha256": "65c9d6765457997303febc8d0afce4e33ad9f7a5e40afe492a7d8001112a0704"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.49.0/app-marcador_knob.bin",
+     "tamanho": 2568352,
+     "sha256": "0b246c0b8582922c47f946a4db4ccf1e914876c4b01ffb9058769b7bdb92b01c"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.49.0/app-marcador_knob_f118.bin",
+     "tamanho": 2805648,
+     "sha256": "a33f16f1de0df7c6b08d0018f2d6200ce37faf1262e08fbf9bcec3a6bb95913c"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.49.0/app-marcador_box128.bin",
+     "tamanho": 2715920,
+     "sha256": "dcc9417b1c493423530ac2a04553ce9764ebe8e9d1149d116df65d8d925181f5"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.45.0",
    "data": "2026-12-19",
