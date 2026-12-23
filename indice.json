@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.49.0",
+ "ultima": "1.51.0",
  "versoes": [
+  {
+   "v": "1.51.0",
+   "data": "2026-12-23",
+   "notas": "Teclado do nome: letra pelo raio do dedo, sem o aviso, nome em 2 linhas. Spotpear BOX: Flesh and Blood numa tela só (vid",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.51.0/app-marcador_sorcery.bin",
+     "tamanho": 2574144,
+     "sha256": "eb0bf13b0f7afe38d7b6f79595e3228f36902a656dc041a5a457818b52e50fdc"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.51.0/app-marcador_knob.bin",
+     "tamanho": 2588464,
+     "sha256": "7dc1faa8068da18eece319682866bc5b88e39b14c3c14e2fffee52cc7d839650"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.51.0/app-marcador_knob_f118.bin",
+     "tamanho": 2826496,
+     "sha256": "db7499753d29a3635ff4a97342f6f234e921baa9d5c3fefe606cff0b7e747dbb"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.51.0/app-marcador_box128.bin",
+     "tamanho": 2735488,
+     "sha256": "d94bc02dcbafeb12db995d79f26f4f31687d4b52bf353c36194e892e2bfbef1a"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-4557e3c4b67e.bin",
+    "tamanho": 1900544,
+    "sha256": "4557e3c4b67e1b8174908e9414d620e01c6ca08026f1ecf49d63a4d148383253"
+   }
+  },
   {
    "v": "1.49.0",
    "data": "2026-12-21",
