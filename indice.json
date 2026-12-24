@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.51.0",
+ "ultima": "1.52.0",
  "versoes": [
+  {
+   "v": "1.52.0",
+   "data": "2026-12-24",
+   "notas": "Flesh and Blood com o layout do BOX em todos os aparelhos (3 telas: principal, ataque e oponente), marcadores recebidos ",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.52.0/app-marcador_sorcery.bin",
+     "tamanho": 2672912,
+     "sha256": "9c8393226e9e5c7addb66af119835b3fa81489ba5aac65041ce2061961f8c9e1"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.52.0/app-marcador_knob.bin",
+     "tamanho": 2687328,
+     "sha256": "0ade610aaf059bfa30f5d1cc407f0ce76f2588ab16d71d945a29207cac723ea9"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.52.0/app-marcador_knob_f118.bin",
+     "tamanho": 2927040,
+     "sha256": "bae3e6e15e0179f3e0a860ad9615de5a7432a707d545c310d0ebfa735d23ba2c"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.52.0/app-marcador_box128.bin",
+     "tamanho": 2834080,
+     "sha256": "a7d721b3490ccc8c785cbd7674921894ddcfb565e15f8ad1c9c31cfe896bf129"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-bf35b83c4608.bin",
+    "tamanho": 1900544,
+    "sha256": "bf35b83c4608e99ff621df49841ef2c2dd6f9dd6aa5f495298c57ce1d0fa70c7"
+   }
+  },
   {
    "v": "1.51.0",
    "data": "2026-12-23",
