@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.52.0",
+ "ultima": "1.57.1",
  "versoes": [
+  {
+   "v": "1.57.1",
+   "data": "2026-12-26",
+   "notas": "Sorcery Blitz novo e desfazer em sequencia; Magic, Commander, Lorcana e One Piece em 3 telas; Uso solo em todos os jogos",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.57.1/app-marcador_sorcery.bin",
+     "tamanho": 2752592,
+     "sha256": "b8cbd703fa7c4b2f9ef4a45e6a9ae4dffefd081071f89864a2a4f467b25cd1c0"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.57.1/app-marcador_knob.bin",
+     "tamanho": 2766624,
+     "sha256": "078bb79717b3acdf599d354441ee79886d061a8aef34f381d47a6a27a6ccbb2f"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.57.1/app-marcador_knob_f118.bin",
+     "tamanho": 3016368,
+     "sha256": "03e3a54ac861cb4ed227da6d79c15c25f8796a41ad408c0fc6869e0f25be58f1"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.57.1/app-marcador_box128.bin",
+     "tamanho": 2914064,
+     "sha256": "1964837a7807b694cd54cce872e19c0d9848e8a9e6d0c55ce91be569509477bf"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-b7839811c0b3.bin",
+    "tamanho": 1900544,
+    "sha256": "b7839811c0b39fc0bd3b48f2052a0dd1901068a48deae1a2e59388056869cdb4"
+   }
+  },
   {
    "v": "1.52.0",
    "data": "2026-12-24",
