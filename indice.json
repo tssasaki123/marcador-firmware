@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.59.8",
+ "ultima": "1.60.2",
  "versoes": [
+  {
+   "v": "1.60.2",
+   "data": "2026-12-26",
+   "notas": "Giro do dedo e aro dos knobs: horario tira, anti-horario soma. Sorcery solo: Simbolos. Aro da vida invertido.",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.60.2/app-marcador_sorcery.bin",
+     "tamanho": 2761024,
+     "sha256": "7dc0b5ced007c368b4b0b12197bc01609ac4242c7ccb813122a533e61a0e03aa"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.60.2/app-marcador_knob.bin",
+     "tamanho": 2774960,
+     "sha256": "a635f6e977b2bcd82637293368cf35f5ac14eb5a48c4a4010052c4bbbdb387b7"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.60.2/app-marcador_knob_f118.bin",
+     "tamanho": 3026112,
+     "sha256": "6e0b91e33265ee2ab2b0080f3b936f9f07c2937c137cd1d31d0f1ff1491a0882"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.60.2/app-marcador_box128.bin",
+     "tamanho": 2922496,
+     "sha256": "d233eecede365c52c25f03a76cc68f06a427aa60fb33b8de904b2bf6dc0c4fce"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-b7839811c0b3.bin",
+    "tamanho": 1900544,
+    "sha256": "b7839811c0b39fc0bd3b48f2052a0dd1901068a48deae1a2e59388056869cdb4"
+   }
+  },
   {
    "v": "1.59.8",
    "data": "2026-12-26",
