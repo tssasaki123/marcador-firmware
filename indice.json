@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.57.1",
+ "ultima": "1.59.8",
  "versoes": [
+  {
+   "v": "1.59.8",
+   "data": "2026-12-26",
+   "notas": "Sorcery: sinais + e -, deslize circular, rounds por jogador, cronometro no Uso solo; Blitz com Toque para iniciar",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.59.8/app-marcador_sorcery.bin",
+     "tamanho": 2759728,
+     "sha256": "974c7da2463e4aeee68b59b4e3f6c8816f398997636d2681e4da4af7885afdba"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.59.8/app-marcador_knob.bin",
+     "tamanho": 2773808,
+     "sha256": "a32c075ac03babe2a25533c8705e9282d6ce35cae7ffac561fcd3e9c2905cc74"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.59.8/app-marcador_knob_f118.bin",
+     "tamanho": 3024176,
+     "sha256": "0a9175ec0d2b092ef77f2553252f02e780b7c67d87ef52c302f6ec1d529465d6"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.59.8/app-marcador_box128.bin",
+     "tamanho": 2921216,
+     "sha256": "dac9a7e637d3abbc4e07619c47b57d41063219d7606016ee324cbd64a045a4c0"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-b7839811c0b3.bin",
+    "tamanho": 1900544,
+    "sha256": "b7839811c0b39fc0bd3b48f2052a0dd1901068a48deae1a2e59388056869cdb4"
+   }
+  },
   {
    "v": "1.57.1",
    "data": "2026-12-26",
