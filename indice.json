@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.60.2",
+ "ultima": "1.61.1",
  "versoes": [
+  {
+   "v": "1.61.1",
+   "data": "2026-12-26",
+   "notas": "Sorcery com varios aparelhos: tocar na mana ou no Threshold troca com a vida no centro (desliga em Opcoes).",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.61.1/app-marcador_sorcery.bin",
+     "tamanho": 2762208,
+     "sha256": "a2b43931def7efd04ae04751ef0beabeede48344fc98402f10164ba1af266bf6"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.61.1/app-marcador_knob.bin",
+     "tamanho": 2776016,
+     "sha256": "704d077a1794456370c1db9136c24da4c8ac858ddc9e8ac08192829ad1c1a7a6"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.61.1/app-marcador_knob_f118.bin",
+     "tamanho": 3027472,
+     "sha256": "dd133f89b3b7a41a784a740abdfc6916c206ba62ff8f0b0935116b5e46fa0bad"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.61.1/app-marcador_box128.bin",
+     "tamanho": 2923664,
+     "sha256": "e752aad3fb432798db67d6a96ea6f5d8276ec77f9856d517e9525752da352da7"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-b7839811c0b3.bin",
+    "tamanho": 1900544,
+    "sha256": "b7839811c0b39fc0bd3b48f2052a0dd1901068a48deae1a2e59388056869cdb4"
+   }
+  },
   {
    "v": "1.60.2",
    "data": "2026-12-26",
