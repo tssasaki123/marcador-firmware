@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.61.1",
+ "ultima": "1.61.2",
  "versoes": [
+  {
+   "v": "1.61.2",
+   "data": "2026-12-26",
+   "notas": "Aro colorido diminui no sentido horario tambem em Commander, Magic, FaB, One Piece e Lorcana.",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.61.2/app-marcador_sorcery.bin",
+     "tamanho": 2762240,
+     "sha256": "a8a01f90c0dd53c495f81b047f5aa9029ce2b543a6e8d4474cfdc89b45d39555"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.61.2/app-marcador_knob.bin",
+     "tamanho": 2776048,
+     "sha256": "1193c92a107c247dd3e7569b7724a57cefdf602efe93c18c20d62dce4aa2125b"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.61.2/app-marcador_knob_f118.bin",
+     "tamanho": 3027504,
+     "sha256": "c493f2afca57f9958dff31ec89b6beb994678bb4272166a4a929651869e4d667"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.61.2/app-marcador_box128.bin",
+     "tamanho": 2923696,
+     "sha256": "09d63d9197ba6d5ac942fc0ba363d64a5dd1324b92873805462b73105052f927"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-b7839811c0b3.bin",
+    "tamanho": 1900544,
+    "sha256": "b7839811c0b39fc0bd3b48f2052a0dd1901068a48deae1a2e59388056869cdb4"
+   }
+  },
   {
    "v": "1.61.1",
    "data": "2026-12-26",
