@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.61.3",
+ "ultima": "1.61.4",
  "versoes": [
+  {
+   "v": "1.61.4",
+   "data": "2026-12-27",
+   "notas": "FaB nos knobs: o aro para de mudar o ataque 2 s depois da última mudança",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.61.4/app-marcador_sorcery.bin",
+     "tamanho": 2764368,
+     "sha256": "c9c0eb2db10eab8f83d53acf5529b640a1a420ae955dfb0a21ab34a94c36b1ee"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.61.4/app-marcador_knob.bin",
+     "tamanho": 2778208,
+     "sha256": "e2c6cdddd0acbfa262420faecb427c213739477a5967028854917f82731b39cb"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.61.4/app-marcador_knob_f118.bin",
+     "tamanho": 3029136,
+     "sha256": "faf5ffaae75e44e81e900e5f0106a81e00f67f1dbae986e77e75fd19602b7d52"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.61.4/app-marcador_box128.bin",
+     "tamanho": 2925888,
+     "sha256": "016f1aac079eec455b12947a0f8a81f67c2aaf7f7893dd056aa9d332c009a694"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.61.3",
    "data": "2026-12-27",
