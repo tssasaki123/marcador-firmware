@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.61.2",
+ "ultima": "1.61.3",
  "versoes": [
+  {
+   "v": "1.61.3",
+   "data": "2026-12-27",
+   "notas": "FaB: nomes em 2 linhas, timer na tela Formato, ataque girado, Uso solo com discos de recurso; todos os jogos: rounds R1,",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.61.3/app-marcador_sorcery.bin",
+     "tamanho": 2764256,
+     "sha256": "4e2579dac9d231dd82206ccca72cd926f986ed541000df68d27640c3f55ac08d"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.61.3/app-marcador_knob.bin",
+     "tamanho": 2778080,
+     "sha256": "4c190c5763c09edd4df51a6e5f0291a4c859d654d770412234934e92575d4192"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.61.3/app-marcador_knob_f118.bin",
+     "tamanho": 3028928,
+     "sha256": "044fd9feefdb452708ee592c8caa3cb1097b3b4b13c91a6301a0ae5230500e83"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.61.3/app-marcador_box128.bin",
+     "tamanho": 2925760,
+     "sha256": "1a14dd9c94a2bd87ed5e8f13720fcf91bd53fe74c6a22b05bbd7ad4a602b5812"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.61.2",
    "data": "2026-12-26",
