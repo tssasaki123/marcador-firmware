@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.61.4",
+ "ultima": "1.62.2",
  "versoes": [
+  {
+   "v": "1.62.2",
+   "data": "2026-12-27",
+   "notas": "FaB: cor do ataque com o aro nos knobs, recursos em círculo, Uso solo com 3 ou 4 (menus girados, recursos no aro, marcad",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.62.2/app-marcador_sorcery.bin",
+     "tamanho": 2769136,
+     "sha256": "762333b7efbd77cc86a932e90f10d2fab6933ce9935fdbed8a51a3726c860f78"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.62.2/app-marcador_knob.bin",
+     "tamanho": 2783152,
+     "sha256": "834b319ca85394cf4621fe5977b9ffd91e58ca35f90fc04cb94276554985801a"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.62.2/app-marcador_knob_f118.bin",
+     "tamanho": 3034896,
+     "sha256": "129883269780ec70fc30ac8c26a4afb12e5f5c238b03baf1d4212fff2f354f50"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.62.2/app-marcador_box128.bin",
+     "tamanho": 2930816,
+     "sha256": "72962edc98117f5880a1119d9997efd22caffec8ed5d6b145647a74e08363110"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.61.4",
    "data": "2026-12-27",
