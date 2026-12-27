@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.62.2",
+ "ultima": "1.63.8",
  "versoes": [
+  {
+   "v": "1.63.8",
+   "data": "2026-12-27",
+   "notas": "Cronômetro do Uso solo começa com um toque e para com o menu aberto; sinais + e − no Lorcana, One Piece e Boardgame solo",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.63.8/app-marcador_sorcery.bin",
+     "tamanho": 2773984,
+     "sha256": "3c8c64c0869d271e0173b4f8dd091ef927ac66618816e8fdeb06db691ce853b9"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.63.8/app-marcador_knob.bin",
+     "tamanho": 2788000,
+     "sha256": "ff89db10be2c3d4931e555e68f5eee5bac142ef08714f624c3d560f19834c93d"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.63.8/app-marcador_knob_f118.bin",
+     "tamanho": 3039664,
+     "sha256": "f4a573cc5deccdd9c4a9919212e48c332445dbd5ab48c5e8c72f21469b4dde8f"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.63.8/app-marcador_box128.bin",
+     "tamanho": 2935712,
+     "sha256": "27877c81c44d715a8468750a4f099507575b26c54b3af4d51e3229ad7ca520d2"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.62.2",
    "data": "2026-12-27",
