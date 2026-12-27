@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.63.8",
+ "ultima": "1.64.0",
  "versoes": [
+  {
+   "v": "1.64.0",
+   "data": "2026-12-27",
+   "notas": "Pela internet mais rápida, continua de onde parou e mostra o sinal",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.64.0/app-marcador_sorcery.bin",
+     "tamanho": 2769840,
+     "sha256": "720dfcd9c023e455fef14d8a7187711cc1cda553399b4a89007c37838ef9f01c"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.64.0/app-marcador_knob.bin",
+     "tamanho": 2784000,
+     "sha256": "2f81865826db97daa136a056913bd1cc2e6ff9385f2a6d51accc21c9ebd98932"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.64.0/app-marcador_knob_f118.bin",
+     "tamanho": 3035488,
+     "sha256": "5922095af79c7a05135a284651bf18d06315576be7ad5c626fefdfe6d3075f3b"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.64.0/app-marcador_box128.bin",
+     "tamanho": 2931568,
+     "sha256": "11e569e969005615ef89cb6cfc71e36542b7d7ead908c5d0a2bda7135aaaf9cf"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.63.8",
    "data": "2026-12-27",
