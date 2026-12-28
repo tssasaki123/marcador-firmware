@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.64.0",
+ "ultima": "1.67.1",
  "versoes": [
+  {
+   "v": "1.67.1",
+   "data": "2026-12-28",
+   "notas": "Botão BOOT volta ao jogo; Configurações, menu Jogadores e telas de nome melhores",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.67.1/app-marcador_sorcery.bin",
+     "tamanho": 2931072,
+     "sha256": "78341e52a0e7acae5df7dffc0117ddecf99bd7f0282529e0e444b2710dcbe354"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.67.1/app-marcador_knob.bin",
+     "tamanho": 2945104,
+     "sha256": "dc021d88d23542bc9c20450a48bab481c08fb90c1813e7431811279d0db222a5"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.67.1/app-marcador_knob_f118.bin",
+     "tamanho": 3197248,
+     "sha256": "5b302406aa57868683e75d9d8a3d3232b8a5dc8a163119913cf45665fbe4113f"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.67.1/app-marcador_box128.bin",
+     "tamanho": 3092736,
+     "sha256": "c6c13c739b47b1d64a3d6c80cb82c152b80751b96688ea3222283b98aeea3b01"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.64.0",
    "data": "2026-12-27",
