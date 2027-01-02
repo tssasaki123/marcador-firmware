@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.67.1",
+ "ultima": "1.68.0",
  "versoes": [
+  {
+   "v": "1.68.0",
+   "data": "2027-01-02",
+   "notas": "Bateria: processador econômico sempre, Equilibrada como padrão, peças sem uso desligadas",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.68.0/app-marcador_sorcery.bin",
+     "tamanho": 2931168,
+     "sha256": "28c71bc59c95e25ff914746e2270393d206caa5e685970b04b836da4db125fdc"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.68.0/app-marcador_knob.bin",
+     "tamanho": 2945200,
+     "sha256": "608cb300035e2b0b3d33243c1303c1dc822191fbc2441167839d59b2624fb397"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.68.0/app-marcador_knob_f118.bin",
+     "tamanho": 3197376,
+     "sha256": "8b7e643d3bc079105a354a032f792858f2a47df916c9d96c1c2675dec0827592"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.68.0/app-marcador_box128.bin",
+     "tamanho": 3092880,
+     "sha256": "3ff6033bc64e2feeb5830df1b13b4c8e9c9485589faa8546471bfa883784a13f"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.67.1",
    "data": "2026-12-28",
