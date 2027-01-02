@@ -1,7 +1,39 @@
 {
  "formato": 1,
- "ultima": "1.67.1",
+ "ultima": "1.69.0",
  "versoes": [
+  {
+   "v": "1.69.0",
+   "data": "2027-01-02",
+   "notas": "Compartilhar jogos entre aparelhos pelo rádio; bateria: processador econômico sempre",
+   "apps": {
+    "marcador_sorcery": {
+     "arquivo": "v1.69.0/app-marcador_sorcery.bin",
+     "tamanho": 2947088,
+     "sha256": "b648590a34c2c3f17ba2d544341e578a3162a3dd925bba1b78ae8289c2078755"
+    },
+    "marcador_knob": {
+     "arquivo": "v1.69.0/app-marcador_knob.bin",
+     "tamanho": 2960880,
+     "sha256": "1568ac21cd8740cc84221bb99911356ff7ed5dfdd4f96d550368829d05842073"
+    },
+    "marcador_knob_f118": {
+     "arquivo": "v1.69.0/app-marcador_knob_f118.bin",
+     "tamanho": 3216752,
+     "sha256": "50d6d29e0d689238844f667072666346f542ee8195630d9cc3641a2189679041"
+    },
+    "marcador_box128": {
+     "arquivo": "v1.69.0/app-marcador_box128.bin",
+     "tamanho": 3108720,
+     "sha256": "630edfe8e79cf555c6bc3618d040591a736177ae91d2b34c0b32c86f88ebe568"
+    }
+   },
+   "jogos": {
+    "arquivo": "jogos/jogos-5052cbcb045d.bin",
+    "tamanho": 1900544,
+    "sha256": "5052cbcb045de4faa2e566691e9c84f6841908d5c4662c75cdb2d727ee4cef20"
+   }
+  },
   {
    "v": "1.67.1",
    "data": "2026-12-28",
